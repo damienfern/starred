@@ -1182,7 +1182,7 @@
 - [phyver/GameShell](https://github.com/phyver/GameShell) - a game to learn (or teach) how to use standard commands in a Unix shell
 - [N0NameN0/CODEF_Ansi_Logo_Maker](https://github.com/N0NameN0/CODEF_Ansi_Logo_Maker) - A tiny web tool to use TDF (TheDraw font files) to create logo.
 - [ChocolateBread799/dotfiles](https://github.com/ChocolateBread799/dotfiles) - My Awesomewm dotfile
-- [scienceetonnante/WordleSutom](https://github.com/scienceetonnante/WordleSutom) - Solve Wordle Sutom using maximum expected information
+- [scienceetonnante/wordle-sutom](https://github.com/scienceetonnante/wordle-sutom) - Solve Wordle Sutom using maximum expected information
 - [flancast90/camview](https://github.com/flancast90/camview) - A CLI-tool used to stream CCTV online footage based on URL params
 - [francoismari/elyze](https://github.com/francoismari/elyze) - 
 - [kahun/awesome-sysadmin](https://github.com/kahun/awesome-sysadmin) - A curated list of amazingly awesome open source sysadmin resources inspired by Awesome PHP.
