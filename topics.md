@@ -223,7 +223,7 @@
 
 ## agent 
 
-- [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI 
+- [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemi
 
 ## agents 
 
@@ -234,7 +234,7 @@
 ## ai 
 
 - [RSSNext/Folo](https://github.com/RSSNext/Folo) - 🧡 Folo is the AI RSS Reader
-- [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI 
+- [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemi
 - [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) - real time face swap and one-click video deepfake with only a single image
 - [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) - NVR with realtime local object detection for IP cameras
 - [thepersonalaicompany/amurex](https://github.com/thepersonalaicompany/amurex) - World's first AI meeting copilot → The Invisible Companion for Work + Life
@@ -398,7 +398,7 @@
 
 ## chatgpt 
 
-- [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI 
+- [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemi
 
 ## chrome 
 
@@ -615,7 +615,7 @@
 
 ## emacs 
 
-- [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI 
+- [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemi
 
 ## es6 
 
@@ -946,7 +946,7 @@
 
 - [dagucloud/dagu](https://github.com/dagucloud/dagu) - Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One b
 - [winfunc/opcode](https://github.com/winfunc/opcode) - A powerful GUI app and Toolkit for Claude Code - Create custom agents, manage interactive Claude Code sessions, run secure background agents, and more.
-- [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI 
+- [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemi
 - [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 
 ## low-code 
@@ -1087,11 +1087,11 @@
 
 ## obsidian 
 
-- [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI 
+- [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemi
 
 ## obsidian-md 
 
-- [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI 
+- [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemi
 
 ## open-data 
 
@@ -1296,7 +1296,7 @@
 
 ## productivity 
 
-- [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI 
+- [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemi
 - [alyssaxuu/screenity](https://github.com/alyssaxuu/screenity) - The free and privacy-friendly screen recorder with no limits 🎥
 - [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) - Virtual whiteboard for sketching hand-drawn like diagrams
 - [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) - Collection of handy online tools for developers, with great UX.
@@ -1346,7 +1346,7 @@
 
 ## rag 
 
-- [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI 
+- [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemi
 
 ## raspberry-pi 
 
@@ -1468,7 +1468,7 @@
 - [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) - Proxmox VE Helper-Scripts (Community Edition)
 - [fosrl/pangolin](https://github.com/fosrl/pangolin) - Open-source reverse proxy and VPN replacement built on WireGuard®. Identity-aware, zero-trust access to private apps, servers, and AI models from anywhere, without opening ports.
 - [henrygd/beszel](https://github.com/henrygd/beszel) - Lightweight server monitoring with historical data, docker stats, and alerts.
-- [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI 
+- [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemi
 - [runs-on/runs-on](https://github.com/runs-on/runs-on) - Self-hosted GitHub Actions runners made simple. For AWS. 10x cheaper, up to 2x faster, and unlimited caching. Best alternative to Actions Runner Controller.
 - [Forceu/Gokapi](https://github.com/Forceu/Gokapi) - Lightweight selfhosted Firefox Send alternative without public upload. AWS S3 supported.
 - [glanceapp/glance](https://github.com/glanceapp/glance) - A self-hosted dashboard that puts all your feeds in one place
