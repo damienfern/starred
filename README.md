@@ -75,7 +75,6 @@
 ## CSS 
 
 - [woj-ciech/SocialPath](https://github.com/woj-ciech/SocialPath) - Track users across social media platform
-- [OWASP/wstg](https://github.com/OWASP/wstg) - The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.
 - [maxchehab/CSS-Keylogging](https://github.com/maxchehab/CSS-Keylogging) - Chrome extension and Express server that exploits keylogging abilities of CSS.
 
 ## Clojure 
@@ -195,6 +194,7 @@
 - [panva/node-oidc-provider-example](https://github.com/panva/node-oidc-provider-example) - A step-by-step approach to getting an OpenID Connect Provider instance up and running using oidc-provider
 - [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) - Docker container for managing Nginx proxy hosts with a simple, powerful interface
 - [jas-/crypt.io](https://github.com/jas-/crypt.io) - Encryption enabled browser storage
+- [OWASP/wstg](https://github.com/OWASP/wstg) - The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.
 - [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) - The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.
 - [NoiSek/Aether](https://github.com/NoiSek/Aether) - A sleek ArchLinux login manager for lightdm-webkit. ( lightdm-webkit-theme-aether )
 - [artur9010/lightdm-webkit-material](https://github.com/artur9010/lightdm-webkit-material) - [PROJECT ABANDONED] A material design LightDM Webkit greeter theme
